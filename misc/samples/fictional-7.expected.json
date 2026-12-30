@@ -1,0 +1,20 @@
+{
+  "status": "final",
+  "awayR": 0,
+  "homeR": 1,
+  "awayH": 0,
+  "homeH": 1,
+  "awayPA": 21,
+  "homePA": 19,
+  "awayHR": 0,
+  "homeHR": 1,
+  "awayPitchOuts": 18,
+  "homePitchOuts": 21,
+  "awayPitchBF": 19,
+  "homePitchBF": 21,
+  "awayPitchRuns": 1,
+  "homePitchRuns": 0,
+  "awayPitchER": 1,
+  "homePitchER": 0,
+  "rowCount": 40
+}
